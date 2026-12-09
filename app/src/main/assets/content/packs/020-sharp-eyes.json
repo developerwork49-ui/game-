@@ -1,0 +1,154 @@
+{
+  "schema": 1,
+  "id": "sharp-eyes",
+  "version": 1,
+  "order": 20,
+  "title": "Sharp Eyes",
+  "subtitle": "Spot the tiny difference",
+  "icon": "👀",
+  "accent": "#3FA7F5",
+  "levels": [
+    {
+      "id": "sharp-eyes-01",
+      "difficulty": "easy",
+      "repeat": { "tile": { "shape": "triangle", "color": "#1FBF8F" }, "count": 3 },
+      "odd": { "shape": "triangle", "color": "#1FBF8F", "rotate": 180 },
+      "explain": "One triangle points down. The others point up."
+    },
+    {
+      "id": "sharp-eyes-02",
+      "difficulty": "easy",
+      "repeat": { "tile": { "shape": "square", "color": "#FF6B6B", "count": 4 }, "count": 3 },
+      "odd": { "shape": "square", "color": "#FF6B6B", "count": 5 },
+      "explain": "One tile has five squares. The others have four."
+    },
+    {
+      "id": "sharp-eyes-03",
+      "difficulty": "easy",
+      "repeat": { "tile": "🐟", "count": 3 },
+      "odd": { "emoji": "🐟", "flipX": true },
+      "explain": "One fish is swimming the other way."
+    },
+    {
+      "id": "sharp-eyes-04",
+      "difficulty": "easy",
+      "repeat": { "tile": { "shape": "hexagon", "color": "#FF9F1C" }, "count": 3 },
+      "odd": { "shape": "pentagon", "color": "#FF9F1C" },
+      "explain": "One shape has five sides (a pentagon). The others have six (hexagons)."
+    },
+    {
+      "id": "sharp-eyes-05",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "ring", "color": "#6C4DF6" }, "count": 5 },
+      "odd": { "shape": "circle", "color": "#6C4DF6" },
+      "explain": "One circle is filled in. The others are rings."
+    },
+    {
+      "id": "sharp-eyes-06",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "diamond", "color": "#3FA7F5" }, "count": 5 },
+      "odd": { "shape": "diamond", "color": "#1D6FB8" },
+      "explain": "One diamond is a darker blue."
+    },
+    {
+      "id": "sharp-eyes-07",
+      "difficulty": "medium",
+      "repeat": { "tile": "🐌", "count": 5 },
+      "odd": { "emoji": "🐌", "flipX": true },
+      "explain": "One snail is facing the other way."
+    },
+    {
+      "id": "sharp-eyes-08",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "heart", "color": "#EF476F" }, "count": 5 },
+      "odd": { "shape": "heart", "color": "#EF476F", "scale": 0.72 },
+      "explain": "One heart is smaller than the others."
+    },
+    {
+      "id": "sharp-eyes-09",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "moon", "color": "#FFC845" }, "count": 5 },
+      "odd": { "shape": "moon", "color": "#FFC845", "flipX": true },
+      "explain": "One moon is facing the other way."
+    },
+    {
+      "id": "sharp-eyes-10",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "arrow", "color": "#1FBF8F", "rotate": 45 }, "count": 5 },
+      "odd": { "shape": "arrow", "color": "#1FBF8F", "rotate": 135 },
+      "explain": "One arrow points down and to the right. The others point up and to the right."
+    },
+    {
+      "id": "sharp-eyes-11",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "cross", "color": "#6C4DF6" }, "count": 5 },
+      "odd": { "shape": "cross", "color": "#6C4DF6", "rotate": 45 },
+      "explain": "One is an X. The others are plus signs."
+    },
+    {
+      "id": "sharp-eyes-12",
+      "difficulty": "medium",
+      "repeat": { "tile": "🐢", "count": 5 },
+      "odd": { "emoji": "🐢", "flipX": true },
+      "explain": "One turtle is walking the other way."
+    },
+    {
+      "id": "sharp-eyes-13",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "heart", "color": "#FF6B6B", "count": 3 }, "count": 5 },
+      "odd": { "shape": "heart", "color": "#6C4DF6", "count": 3 },
+      "explain": "One group of hearts is purple. The others are red."
+    },
+    {
+      "id": "sharp-eyes-14",
+      "difficulty": "medium",
+      "repeat": { "tile": "🎈", "count": 5 },
+      "odd": { "emoji": "🎈", "rotate": 180 },
+      "explain": "One balloon is upside down."
+    },
+    {
+      "id": "sharp-eyes-15",
+      "difficulty": "medium",
+      "prompt": "Look closely at the letters!",
+      "repeat": { "tile": { "text": "b" }, "count": 5 },
+      "odd": { "text": "d" },
+      "explain": "One letter is a d. The others are b."
+    },
+    {
+      "id": "sharp-eyes-16",
+      "difficulty": "medium",
+      "repeat": { "tile": { "text": "6" }, "count": 5 },
+      "odd": { "text": "9" },
+      "explain": "One number is a 9. The others are 6."
+    },
+    {
+      "id": "sharp-eyes-17",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "star", "color": "#FF9F1C" }, "count": 5 },
+      "odd": { "shape": "star", "color": "#FF9F1C", "alpha": 0.55 },
+      "explain": "One star is paler than the others."
+    },
+    {
+      "id": "sharp-eyes-18",
+      "difficulty": "medium",
+      "prompt": "Read every word carefully.",
+      "repeat": { "tile": { "text": "SAW" }, "count": 5 },
+      "odd": { "text": "WAS" },
+      "explain": "One word says WAS. The others say SAW — the same letters backwards!"
+    },
+    {
+      "id": "sharp-eyes-19",
+      "difficulty": "hard",
+      "repeat": { "tile": { "shape": "square", "color": "#3FA7F5" }, "count": 8 },
+      "odd": { "shape": "square", "color": "#3FA7F5", "rotate": 12 },
+      "explain": "One square is slightly tilted."
+    },
+    {
+      "id": "sharp-eyes-20",
+      "difficulty": "hard",
+      "repeat": { "tile": { "shape": "circle", "color": "#6C4DF6" }, "count": 8 },
+      "odd": { "shape": "circle", "color": "#9A85FA" },
+      "explain": "One circle is a lighter purple."
+    }
+  ]
+}

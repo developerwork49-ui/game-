@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "master-mind",
+  "version": 1,
+  "order": 40,
+  "title": "Master Mind",
+  "subtitle": "Big boards for true puzzle masters",
+  "icon": "🏆",
+  "accent": "#EF476F",
+  "levels": [
+    {
+      "id": "master-mind-01",
+      "difficulty": "hard",
+      "repeat": { "tile": { "shape": "hexagon", "color": "#1FBF8F" }, "count": 8 },
+      "odd": { "shape": "hexagon", "color": "#1FBF8F", "rotate": 30 },
+      "explain": "One hexagon is turned so a flat side is on top. The others have a point on top."
+    },
+    {
+      "id": "master-mind-02",
+      "difficulty": "hard",
+      "repeat": { "tile": { "text": "E" }, "count": 8 },
+      "odd": { "text": "F" },
+      "explain": "One letter is an F. The others are E."
+    },
+    {
+      "id": "master-mind-03",
+      "difficulty": "hard",
+      "repeat": { "tile": "✏️", "count": 8 },
+      "odd": { "emoji": "✏️", "flipX": true },
+      "explain": "One pencil points the other way."
+    },
+    {
+      "id": "master-mind-04",
+      "difficulty": "hard",
+      "prompt": "Count carefully!",
+      "repeat": { "tile": { "shape": "circle", "color": "#6C4DF6", "count": 6 }, "count": 8 },
+      "odd": { "shape": "circle", "color": "#6C4DF6", "count": 7 },
+      "explain": "One tile has seven dots. The others have six."
+    },
+    {
+      "id": "master-mind-05",
+      "difficulty": "hard",
+      "prompt": "Think about prime numbers.",
+      "common": [
+        { "text": "2" }, { "text": "3" }, { "text": "5" }, { "text": "7" },
+        { "text": "11" }, { "text": "13" }, { "text": "17" }, { "text": "19" }
+      ],
+      "odd": { "text": "21" },
+      "explain": "21 = 3 × 7, so it is not a prime number. All the others can only be divided by 1 and themselves."
+    },
+    {
+      "id": "master-mind-06",
+      "difficulty": "hard",
+      "repeat": { "tile": { "shape": "square", "color": "#FF6B6B" }, "count": 8 },
+      "odd": { "shape": "square", "color": "#FF9A9A" },
+      "explain": "One square is a lighter red."
+    },
+    {
+      "id": "master-mind-07",
+      "difficulty": "hard",
+      "repeat": { "tile": { "text": "STOP" }, "count": 8 },
+      "odd": { "text": "SPOT" },
+      "explain": "One word says SPOT. The others say STOP."
+    },
+    {
+      "id": "master-mind-08",
+      "difficulty": "hard",
+      "prompt": "What time is it?",
+      "common": ["🕐", "🕑", "🕒", "🕓", "🕔", "🕕", "🕖", "🕗"],
+      "odd": "🕤",
+      "explain": "One clock shows half past nine. All the others show an exact hour (o'clock)."
+    },
+    {
+      "id": "master-mind-09",
+      "difficulty": "hard",
+      "repeat": { "tile": { "text": "R" }, "count": 8 },
+      "odd": { "text": "R", "flipX": true },
+      "explain": "One R is back to front, like in a mirror."
+    },
+    {
+      "id": "master-mind-10",
+      "difficulty": "hard",
+      "common": ["🐔", "🦆", "🐢", "🐊", "🐸", "🐧", "🐞", "🐙"],
+      "odd": "🐬",
+      "explain": "Dolphins are mammals and give birth to live babies. All the other animals here hatch from eggs."
+    },
+    {
+      "id": "master-mind-11",
+      "difficulty": "hard",
+      "repeat": { "tile": { "shape": "heart", "color": "#EF476F" }, "count": 8 },
+      "odd": { "shape": "heart", "color": "#EF476F", "rotate": 180 },
+      "explain": "One heart is upside down."
+    },
+    {
+      "id": "master-mind-12",
+      "difficulty": "hard",
+      "prompt": "Do the maths!",
+      "common": [
+        { "text": "3×4" }, { "text": "2×6" }, { "text": "6×2" }, { "text": "4×3" },
+        { "text": "12×1" }, { "text": "1×12" }, { "text": "24÷2" }, { "text": "10+2" }
+      ],
+      "odd": { "text": "5+8" },
+      "explain": "5 + 8 = 13. Every other tile equals 12."
+    },
+    {
+      "id": "master-mind-13",
+      "difficulty": "hard",
+      "common": ["⚽", "🏀", "🏈", "⚾", "🎾", "🏐", "🏉", "🎱"],
+      "odd": "⛸️",
+      "explain": "The ice skate is not a ball. All the others are balls used in sports and games."
+    },
+    {
+      "id": "master-mind-14",
+      "difficulty": "hard",
+      "repeat": { "tile": { "shape": "star", "color": "#FFC845" }, "count": 8 },
+      "odd": { "shape": "star", "color": "#FFC845", "scale": 0.86 },
+      "explain": "One star is a little smaller than the others."
+    },
+    {
+      "id": "master-mind-15",
+      "difficulty": "hard",
+      "prompt": "Which one is written differently?",
+      "common": [
+        { "text": "I" }, { "text": "II" }, { "text": "III" }, { "text": "IV" },
+        { "text": "V" }, { "text": "VI" }, { "text": "VII" }, { "text": "VIII" }
+      ],
+      "odd": { "text": "10" },
+      "explain": "10 is written with ordinary digits. The others are Roman numerals (1 to 8)."
+    },
+    {
+      "id": "master-mind-16",
+      "difficulty": "hard",
+      "timeLimit": 60,
+      "repeat": { "tile": "🍀", "count": 11 },
+      "odd": "☘️",
+      "explain": "One clover has three leaves (a shamrock). The others have four leaves."
+    },
+    {
+      "id": "master-mind-17",
+      "difficulty": "hard",
+      "timeLimit": 60,
+      "repeat": { "tile": { "text": "O", "color": "#6C4DF6" }, "count": 11 },
+      "odd": { "text": "Q", "color": "#6C4DF6" },
+      "explain": "One letter is a Q — look for its little tail. The others are O."
+    },
+    {
+      "id": "master-mind-18",
+      "difficulty": "hard",
+      "timeLimit": 60,
+      "repeat": { "tile": { "shape": "square", "color": "#3FA7F5", "rotate": 45 }, "count": 11 },
+      "odd": { "shape": "diamond", "color": "#3FA7F5" },
+      "explain": "One shape is a diamond: it is taller and narrower. The others are squares turned on their corner."
+    },
+    {
+      "id": "master-mind-19",
+      "difficulty": "hard",
+      "prompt": "Where does it grow?",
+      "common": ["🍎", "🍐", "🍊", "🍋", "🍑", "🍒", "🥥", "🌰"],
+      "odd": "🍓",
+      "explain": "Strawberries grow on small plants close to the ground. The others grow on trees."
+    },
+    {
+      "id": "master-mind-20",
+      "difficulty": "hard",
+      "timeLimit": 60,
+      "prompt": "The final challenge!",
+      "repeat": { "tile": { "text": "1001" }, "count": 11 },
+      "odd": { "text": "1010" },
+      "explain": "One number reads 1010. The others read 1001."
+    }
+  ]
+}

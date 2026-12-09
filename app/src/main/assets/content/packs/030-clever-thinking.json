@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "id": "clever-thinking",
+  "version": 1,
+  "order": 30,
+  "title": "Clever Thinking",
+  "subtitle": "What do they have in common?",
+  "icon": "🧠",
+  "accent": "#FF9F1C",
+  "levels": [
+    {
+      "id": "clever-thinking-01",
+      "difficulty": "medium",
+      "common": ["🐶", "🐮", "🐴", "🐷", "🐵"],
+      "odd": "🐔",
+      "explain": "The chicken is a bird. The others are mammals."
+    },
+    {
+      "id": "clever-thinking-02",
+      "difficulty": "medium",
+      "prompt": "Which one can't fly?",
+      "common": ["🐦", "✈️", "🚁", "🦋", "🎈"],
+      "odd": "🚢",
+      "explain": "A ship sails on water. All the others can fly."
+    },
+    {
+      "id": "clever-thinking-03",
+      "difficulty": "medium",
+      "common": [{ "text": "12" }, { "text": "18" }, { "text": "24" }, { "text": "30" }, { "text": "8" }],
+      "odd": { "text": "15" },
+      "explain": "15 is an odd number. The others are even."
+    },
+    {
+      "id": "clever-thinking-04",
+      "difficulty": "medium",
+      "common": ["🔥", "☀️", "☕", "🌶️", "🌋"],
+      "odd": "⛄",
+      "explain": "The snowman is cold. Everything else is hot."
+    },
+    {
+      "id": "clever-thinking-05",
+      "difficulty": "medium",
+      "common": ["🎸", "🎹", "🎺", "🎻", "🥁"],
+      "odd": "🎨",
+      "explain": "The palette is for painting. The others make music."
+    },
+    {
+      "id": "clever-thinking-06",
+      "difficulty": "medium",
+      "common": ["🍌", "🌻", "🐥", "🌽", "🍋"],
+      "odd": "🍇",
+      "explain": "The grapes are purple. Everything else is yellow."
+    },
+    {
+      "id": "clever-thinking-07",
+      "difficulty": "medium",
+      "common": ["🐮", "🐷", "🐑", "🐔", "🐴"],
+      "odd": "🦁",
+      "explain": "The lion is a wild animal. The others live on a farm."
+    },
+    {
+      "id": "clever-thinking-08",
+      "difficulty": "medium",
+      "common": [{ "text": "10" }, { "text": "25" }, { "text": "35" }, { "text": "50" }, { "text": "45" }],
+      "odd": { "text": "32" },
+      "explain": "32 is not in the 5 times table. The others are."
+    },
+    {
+      "id": "clever-thinking-09",
+      "difficulty": "medium",
+      "common": ["🔨", "🔧", "✂️", "🔩", "📏"],
+      "odd": "🍞",
+      "explain": "Bread is food. The others are tools."
+    },
+    {
+      "id": "clever-thinking-10",
+      "difficulty": "medium",
+      "common": ["🐦", "🦆", "🦉", "🐧", "🦅"],
+      "odd": "🦇",
+      "explain": "The bat can fly, but it is a mammal, not a bird."
+    },
+    {
+      "id": "clever-thinking-11",
+      "difficulty": "medium",
+      "common": [{ "text": "A" }, { "text": "B" }, { "text": "C" }, { "text": "D" }, { "text": "E" }],
+      "odd": { "text": "f" },
+      "explain": "f is a lowercase letter. The others are capitals."
+    },
+    {
+      "id": "clever-thinking-12",
+      "difficulty": "medium",
+      "prompt": "Which shape is different?",
+      "common": [
+        { "shape": "triangle", "color": "#1FBF8F" },
+        { "shape": "square", "color": "#3FA7F5" },
+        { "shape": "pentagon", "color": "#FF9F1C" },
+        { "shape": "hexagon", "color": "#EF476F" },
+        { "shape": "diamond", "color": "#6C4DF6" }
+      ],
+      "odd": { "shape": "circle", "color": "#FFC845" },
+      "explain": "The circle has no corners. All the other shapes have straight sides and corners."
+    },
+    {
+      "id": "clever-thinking-13",
+      "difficulty": "medium",
+      "prompt": "Which word doesn't rhyme?",
+      "common": [{ "text": "CAT" }, { "text": "HAT" }, { "text": "BAT" }, { "text": "MAT" }, { "text": "RAT" }],
+      "odd": { "text": "DOG" },
+      "explain": "DOG doesn't rhyme with the others. They all end in -AT."
+    },
+    {
+      "id": "clever-thinking-14",
+      "difficulty": "medium",
+      "prompt": "Do the maths!",
+      "common": [{ "text": "2+2" }, { "text": "3+1" }, { "text": "1+3" }, { "text": "4+0" }, { "text": "0+4" }],
+      "odd": { "text": "2+3" },
+      "explain": "2 + 3 = 5. All the others add up to 4."
+    },
+    {
+      "id": "clever-thinking-15",
+      "difficulty": "hard",
+      "common": ["🐟", "🐠", "🐡", "🐙", "🦀", "🐬", "🐳", "🦑"],
+      "odd": "🐫",
+      "explain": "The camel lives in the desert. The others live in the sea."
+    },
+    {
+      "id": "clever-thinking-16",
+      "difficulty": "hard",
+      "common": ["🍎", "🍐", "🍊", "🍋", "🍌", "🍉", "🍇", "🍓"],
+      "odd": "🥔",
+      "explain": "The potato is a vegetable. The others are fruits."
+    },
+    {
+      "id": "clever-thinking-17",
+      "difficulty": "hard",
+      "prompt": "Think about the 3 times table.",
+      "common": [
+        { "text": "3" }, { "text": "6" }, { "text": "9" }, { "text": "12" },
+        { "text": "15" }, { "text": "18" }, { "text": "21" }, { "text": "27" }
+      ],
+      "odd": { "text": "25" },
+      "explain": "25 can't be divided by 3. All the others are in the 3 times table."
+    },
+    {
+      "id": "clever-thinking-18",
+      "difficulty": "medium",
+      "common": ["⏰", "⌚", "⏱️", "⌛", "🕰️"],
+      "odd": "📏",
+      "explain": "A ruler measures length. The others measure time."
+    },
+    {
+      "id": "clever-thinking-19",
+      "difficulty": "medium",
+      "common": ["⛵", "🚤", "🚢", "🛶", "⛴️"],
+      "odd": "🚂",
+      "explain": "The train travels on land. The others travel on water."
+    },
+    {
+      "id": "clever-thinking-20",
+      "difficulty": "hard",
+      "prompt": "Which one has no wings?",
+      "common": ["🐦", "🦋", "🐝", "✈️", "🦅", "🐞", "🦆", "🦇"],
+      "odd": "🐌",
+      "explain": "The snail has no wings. Everything else does — even the ladybird hides its wings under its shell!"
+    }
+  ]
+}

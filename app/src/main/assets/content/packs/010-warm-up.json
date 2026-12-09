@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "warm-up",
+  "version": 1,
+  "order": 10,
+  "title": "Warm Up",
+  "subtitle": "Easy puzzles to get your brain going",
+  "icon": "🌱",
+  "accent": "#1FBF8F",
+  "levels": [
+    {
+      "id": "warm-up-01",
+      "difficulty": "easy",
+      "common": ["🍎", "🍌", "🍇"],
+      "odd": "🥕",
+      "explain": "The carrot is a vegetable. The others are fruits."
+    },
+    {
+      "id": "warm-up-02",
+      "difficulty": "easy",
+      "common": ["🐶", "🐱", "🐰"],
+      "odd": "🚗",
+      "explain": "The car is a vehicle. The others are animals."
+    },
+    {
+      "id": "warm-up-03",
+      "difficulty": "easy",
+      "repeat": { "tile": { "shape": "circle", "color": "#EF476F" }, "count": 3 },
+      "odd": { "shape": "circle", "color": "#3FA7F5" },
+      "explain": "One circle is blue. The others are red."
+    },
+    {
+      "id": "warm-up-04",
+      "difficulty": "easy",
+      "common": ["🚗", "🚌", "🚲"],
+      "odd": "🍕",
+      "explain": "Pizza is food. The others are ways to travel."
+    },
+    {
+      "id": "warm-up-05",
+      "difficulty": "easy",
+      "common": ["☀️", "🌧️", "❄️"],
+      "odd": "🎸",
+      "explain": "The guitar is a musical instrument. The others are kinds of weather."
+    },
+    {
+      "id": "warm-up-06",
+      "difficulty": "easy",
+      "repeat": { "tile": { "shape": "square", "color": "#6C4DF6" }, "count": 3 },
+      "odd": { "shape": "triangle", "color": "#6C4DF6" },
+      "explain": "One shape is a triangle. The others are squares."
+    },
+    {
+      "id": "warm-up-07",
+      "difficulty": "easy",
+      "common": ["🐟", "🐙", "🐬"],
+      "odd": "🐘",
+      "explain": "The elephant lives on land. The others live in the sea."
+    },
+    {
+      "id": "warm-up-08",
+      "difficulty": "easy",
+      "common": ["⚽", "🏀", "🎾"],
+      "odd": "🍩",
+      "explain": "The doughnut is a snack. The others are sports balls."
+    },
+    {
+      "id": "warm-up-09",
+      "difficulty": "easy",
+      "prompt": "Which number is different?",
+      "common": [{ "text": "2" }, { "text": "4" }, { "text": "6" }],
+      "odd": { "text": "7" },
+      "explain": "7 is an odd number. 2, 4 and 6 are even numbers."
+    },
+    {
+      "id": "warm-up-10",
+      "difficulty": "easy",
+      "common": ["👕", "👖", "👗"],
+      "odd": "🔨",
+      "explain": "The hammer is a tool. The others are clothes."
+    },
+    {
+      "id": "warm-up-11",
+      "difficulty": "easy",
+      "repeat": { "tile": { "shape": "circle", "color": "#FF9F1C", "count": 2 }, "count": 3 },
+      "odd": { "shape": "circle", "color": "#FF9F1C", "count": 3 },
+      "explain": "One tile has three dots. The others have two."
+    },
+    {
+      "id": "warm-up-12",
+      "difficulty": "easy",
+      "common": ["🌷", "🌻", "🌹"],
+      "odd": "🍄",
+      "explain": "The mushroom is a fungus. The others are flowers."
+    },
+    {
+      "id": "warm-up-13",
+      "difficulty": "easy",
+      "prompt": "Which letter doesn't belong?",
+      "common": [{ "text": "A" }, { "text": "E" }, { "text": "O" }],
+      "odd": { "text": "K" },
+      "explain": "K is a consonant. A, E and O are vowels."
+    },
+    {
+      "id": "warm-up-14",
+      "difficulty": "easy",
+      "common": ["🐝", "🐞", "🦋"],
+      "odd": "🐦",
+      "explain": "The bird is not an insect. Bees, ladybirds and butterflies are insects."
+    },
+    {
+      "id": "warm-up-15",
+      "difficulty": "easy",
+      "repeat": { "tile": { "shape": "star", "color": "#FFC845" }, "count": 3 },
+      "odd": { "shape": "star", "color": "#FFC845", "rotate": 180 },
+      "explain": "One star is upside down."
+    },
+    {
+      "id": "warm-up-16",
+      "difficulty": "easy",
+      "common": ["🎸", "🎺", "🎻"],
+      "odd": "📷",
+      "explain": "The camera takes pictures. The others are musical instruments."
+    },
+    {
+      "id": "warm-up-17",
+      "difficulty": "easy",
+      "common": ["🍰", "🍦", "🍩"],
+      "odd": "🌽",
+      "explain": "Corn is a vegetable. The others are sweet treats."
+    },
+    {
+      "id": "warm-up-18",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "arrow", "color": "#3FA7F5" }, "count": 5 },
+      "odd": { "shape": "arrow", "color": "#3FA7F5", "rotate": 90 },
+      "explain": "One arrow points right. The others point up."
+    },
+    {
+      "id": "warm-up-19",
+      "difficulty": "medium",
+      "prompt": "Which one has no wheels?",
+      "common": ["🚗", "🚲", "🚌", "🚜", "🚂"],
+      "odd": "⛵",
+      "explain": "The sailboat floats on water and has no wheels. All the others have wheels."
+    },
+    {
+      "id": "warm-up-20",
+      "difficulty": "medium",
+      "repeat": { "tile": { "shape": "heart", "color": "#6C4DF6" }, "count": 5 },
+      "odd": { "shape": "heart", "color": "#FF6B9A" },
+      "explain": "One heart is pink. The others are purple."
+    }
+  ]
+}

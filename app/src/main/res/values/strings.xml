@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Odd One Out</string>
+    <string name="app_title">Odd One Out</string>
+    <string name="app_subtitle">Brain Puzzle</string>
+
+    <!-- Home -->
+    <string name="play">Play</string>
+    <string name="play_again">Play again</string>
+    <string name="continue_subtitle">Level %1$d · %2$s</string>
+    <string name="all_levels_done">Every level solved — replay for 3 stars!</string>
+    <string name="chapters">Chapters</string>
+    <string name="chapters_subtitle">%1$d chapters · %2$d levels</string>
+    <string name="time_attack">Time Attack</string>
+    <string name="time_attack_tagline">Solve as many as you can!</string>
+    <string name="time_attack_rules">Correct: +2 s · Wrong: −3 s</string>
+    <string name="best_score">Best: %1$d</string>
+    <string name="stars">Stars</string>
+    <string name="score">Score</string>
+    <string name="settings">Settings</string>
+    <string name="how_to_play">How to play</string>
+    <string name="back">Back</string>
+
+    <!-- Chapters -->
+    <string name="levels_progress">%1$d / %2$d levels</string>
+    <string name="locked">Locked</string>
+    <string name="more_coming">More chapters are on the way in future updates!</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Hard</string>
+
+    <!-- Play -->
+    <string name="level_number">Level %1$d</string>
+    <string name="default_prompt">Find the odd one out!</string>
+    <string name="hint">Use a hint</string>
+    <string name="restart">Restart level</string>
+    <string name="wrong_feedback">Not that one — look again!</string>
+    <string name="no_hints_left">No hints left. Earn one by getting 3 stars on a level.</string>
+    <string name="mistakes_count">✕ %1$d</string>
+    <string name="tile_description">Tile %1$d</string>
+    <string name="result_3">Brilliant!</string>
+    <string name="result_2">Great job!</string>
+    <string name="result_1">Solved!</string>
+    <string name="points_plus">+%1$d</string>
+    <string name="breakdown_base">Base %1$d</string>
+    <string name="breakdown_speed">Speed +%1$d</string>
+    <string name="breakdown_penalty">Slips −%1$d</string>
+    <string name="earned_hint">+1 hint 💡</string>
+    <string name="new_best">New best!</string>
+    <string name="next_level">Next level</string>
+    <string name="replay">Replay</string>
+    <string name="levels">Levels</string>
+    <string name="home">Home</string>
+    <string name="all_done">You solved every level! New puzzles arrive in future updates.</string>
+    <string name="time_up">Time\'s up!</string>
+    <string name="time_up_body">Take another look — you\'ve got this.</string>
+    <string name="try_again">Try again</string>
+    <string name="no_content">No puzzles available.</string>
+
+    <!-- Time attack -->
+    <string name="solved_count">Solved: %1$d</string>
+    <string name="streak">🔥 %1$d in a row</string>
+    <string name="new_record">New record!</string>
+    <string name="times_up_short">Time\'s up!</string>
+    <string name="time_attack_result">You solved %1$d puzzles</string>
+    <string name="best_streak">Best streak: %1$d</string>
+
+    <!-- Settings -->
+    <string name="sound">Sound effects</string>
+    <string name="vibration">Vibration</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="reset_progress">Reset progress</string>
+    <string name="reset_confirm">This erases all stars, scores and hints. Are you sure?</string>
+    <string name="reset">Reset</string>
+    <string name="cancel">Cancel</string>
+    <string name="about_title">About</string>
+    <string name="about_body">Version %1$s · %2$d levels in %3$d chapters</string>
+    <string name="ads_notice">This game shows a small, child-safe banner ad to stay free. Ads are not personalized, and the game does not collect personal information.</string>
+    <string name="parental_gate_title">Ask a grown-up</string>
+    <string name="parental_gate_question">This opens a web page. What is %1$d × %2$d?</string>
+    <string name="ad_label">Advertisement</string>
+    <!-- TODO before release: host docs/PRIVACY_POLICY.md and put its public URL here. -->
+    <string name="privacy_policy_url" translatable="false">https://example.com/odd-one-out/privacy</string>
+
+    <!-- Help -->
+    <string name="help_1">Look closely at all the pictures. They all have something in common, except one.</string>
+    <string name="help_2">Tap the odd one out. A wrong tap costs points, but you can keep trying.</string>
+    <string name="help_3">Answer fast and without mistakes to earn 3 stars and a bonus hint.</string>
+    <string name="help_4">Stuck? A hint removes one wrong picture.</string>
+    <string name="help_5">Medium and hard levels have a timer. If it runs out, just try again!</string>
+    <string name="lets_play">Let\'s play!</string>
+</resources>
