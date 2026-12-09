@@ -79,8 +79,9 @@
     <string name="parental_gate_title">Ask a grown-up</string>
     <string name="parental_gate_question">This opens a web page. What is %1$d × %2$d?</string>
     <string name="ad_label">Advertisement</string>
-    <!-- TODO before release: host docs/PRIVACY_POLICY.md and put its public URL here. -->
-    <string name="privacy_policy_url" translatable="false">https://example.com/odd-one-out/privacy</string>
+    <!-- Public copy of docs/PRIVACY_POLICY.md. Fill in its [bracketed] placeholders before release;
+         use the same URL in the Play Console. -->
+    <string name="privacy_policy_url" translatable="false">https://github.com/developerwork49-ui/game-/blob/main/docs/PRIVACY_POLICY.md</string>
 
     <!-- Help -->
     <string name="help_1">Look closely at all the pictures. They all have something in common, except one.</string>
