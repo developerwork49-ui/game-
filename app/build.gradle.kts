@@ -16,16 +16,24 @@ val keystoreProps = Properties().apply {
     if (f.exists()) f.inputStream().use { load(it) }
 }
 
-// AdMob IDs. Defaults are Google's official TEST ids, which are safe to use
-// during development. Put your real ids in ~/.gradle/gradle.properties or
-// pass -P on the command line (see docs/ADS.md). Never click your own live ads.
+// AdMob IDs. Defaults are this app's REAL AdMob ids (they are not secrets:
+// both ship inside every APK). Override with -P or ~/.gradle/gradle.properties
+// (see docs/ADS.md), e.g. pass Google's test ids below for safe development.
+// Never click your own live ads: register your phone with
+// oddoneout.admobTestDeviceIds instead.
 val googleTestAppId = "ca-app-pub-3940256099942544~3347511713"
 val googleTestBannerId = "ca-app-pub-3940256099942544/9214589741"
+val realAppId = "ca-app-pub-2325535177960715~8053811760"
+val realBannerId = "ca-app-pub-2325535177960715/6389376307"
 fun prop(name: String, default: String): String =
     (project.findProperty(name) as String?)?.takeIf { it.isNotBlank() } ?: default
 
-val admobAppId = prop("oddoneout.admobAppId", googleTestAppId)
-val admobBannerId = prop("oddoneout.admobBannerId", googleTestBannerId)
+val admobAppId = prop("oddoneout.admobAppId", realAppId)
+val admobBannerId = prop("oddoneout.admobBannerId", realBannerId)
+// Comma-separated hashed device ids (Logcat prints yours on first ad request:
+// "Use RequestConfiguration.Builder().setTestDeviceIds(...)"). Those devices
+// get live ads marked "Test Ad", so you can't accidentally earn invalid clicks.
+val admobTestDeviceIds = prop("oddoneout.admobTestDeviceIds", "")
 val adsEnabled = prop("oddoneout.adsEnabled", "true").toBoolean()
 // Optional: URL of a remote content manifest for over-the-air level packs.
 // Empty = disabled (all content ships inside the app). See docs/CONTENT_GUIDE.md.
@@ -48,6 +56,7 @@ android {
 
         buildConfigField("boolean", "ADS_ENABLED", adsEnabled.toString())
         buildConfigField("String", "ADMOB_BANNER_ID", "\"$admobBannerId\"")
+        buildConfigField("String", "ADMOB_TEST_DEVICE_IDS", "\"$admobTestDeviceIds\"")
         buildConfigField("String", "CONTENT_MANIFEST_URL", "\"$contentManifestUrl\"")
         manifestPlaceholders["admobAppId"] = admobAppId
     }

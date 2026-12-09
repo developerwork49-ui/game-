@@ -9,7 +9,7 @@ This is the step-by-step checklist for the first release and for every content u
 | **Application ID** | `app/build.gradle.kts` → `applicationId` | Currently `com.oddoneout.brainpuzzle`. **It can never change after the first upload.** Use a domain you control, e.g. `com.yourstudio.oddoneout`. (The Kotlin `namespace` can stay as is.) |
 | **App name** | `res/values/strings.xml` → `app_name` | Must match the Play listing closely. Check that the name isn't already taken by another app. |
 | **Privacy policy URL** | `res/values/strings.xml` → `privacy_policy_url` | Host `docs/PRIVACY_POLICY.md` (for example with GitHub Pages) and paste the URL. Play requires one because the app shows ads. |
-| **AdMob IDs** | `~/.gradle/gradle.properties` | See `ADS.md`. |
+| **AdMob IDs** | `app/build.gradle.kts` (real IDs set) | See `ADS.md`. |
 
 ## 1. Create your upload key (once, keep it safe!)
 
@@ -54,7 +54,7 @@ Suggested scheme: `1.x.0` for content updates (new chapters) and `1.x.y` for fix
 * Keep `app/build/outputs/mapping/release/mapping.txt` and upload it in Play Console
   (App bundle explorer → Downloads → ReTrace mapping) for readable crash reports.
 
-If the build prints `WARNING: building a release with Google TEST AdMob ids`, you forgot step 0.
+If the build prints `WARNING: building a release with Google TEST AdMob ids`, a test-ID override is still set in `~/.gradle/gradle.properties` or on the command line.
 
 Optional local smoke test of the release build on a connected phone:
 

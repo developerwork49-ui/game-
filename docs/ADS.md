@@ -30,19 +30,37 @@
    to match your Play Console *Target audience* answers.
 3. **Blocking controls:** consider blocking sensitive categories; the G rating is already enforced in code.
 4. Create an **ad unit → Banner**.
-5. Put the IDs in `~/.gradle/gradle.properties`. This keeps them out of the repository:
+5. The app's real IDs are the defaults in `app/build.gradle.kts` (`realAppId`, `realBannerId`).
+   AdMob IDs are not secrets because every APK contains them. To override them, for example to use Google's
+   official **test** IDs during development, use `-P` or `~/.gradle/gradle.properties`:
 
    ```properties
-   oddoneout.admobAppId=ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY
-   oddoneout.admobBannerId=ca-app-pub-XXXXXXXXXXXXXXXX/ZZZZZZZZZZ
+   oddoneout.admobAppId=ca-app-pub-3940256099942544~3347511713
+   oddoneout.admobBannerId=ca-app-pub-3940256099942544/9214589741
    ```
 
-   Without them, builds use Google's official **test** IDs, which are safe for development.
 6. Publish an **app-ads.txt** file on the developer website listed in your Play Console
    (AdMob → Apps → app-ads.txt shows the exact line).
 
-**Never tap live ads on your own device.** Use debug builds (test IDs) or register your phone as a
-test device in AdMob.
+## Testing on your own phone
+
+**Never tap live ads on your own device.** AdMob can suspend accounts for invalid traffic. Register the phone
+as a test device so it gets real ads labelled "Test Ad":
+
+1. Install the app, open it, and watch Logcat (`adb logcat | grep -i "setTestDeviceIds"`). The SDK prints
+   a line like `Use RequestConfiguration.Builder().setTestDeviceIds(Arrays.asList("33BE2250B43518CCDA7DE426D04EE231"))`.
+   Alternatively, add the device in AdMob → Settings → Test devices (uses the advertising ID).
+2. Add it to `~/.gradle/gradle.properties` (comma-separate several):
+
+   ```properties
+   oddoneout.admobTestDeviceIds=33BE2250B43518CCDA7DE426D04EE231
+   ```
+
+3. Rebuild. Ads on that phone now show a "Test Ad" label.
+
+A new ad unit often returns **no fill** for the first few hours, and AdMob may limit serving until the app is
+reviewed and linked to its Play listing. Child-directed requests also fill less often. A blank slot is normal
+in that case.
 
 To build without any ads, for example for a school edition:
 

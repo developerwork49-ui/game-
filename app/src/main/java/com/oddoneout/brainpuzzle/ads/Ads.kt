@@ -106,6 +106,9 @@ class AdMobProvider(private val bannerUnitId: String) : AdProvider {
                 // Replaces the deprecated child-directed / under-age-of-consent tags.
                 .setAgeRestrictedTreatment(AgeRestrictedTreatment.CHILD)
                 .setMaxAdContentRating(RequestConfiguration.MAX_AD_CONTENT_RATING_G)
+                .setTestDeviceIds(
+                    BuildConfig.ADMOB_TEST_DEVICE_IDS.split(',').map { it.trim() }.filter { it.isNotEmpty() },
+                )
                 .build(),
         )
 
